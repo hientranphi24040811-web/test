@@ -1,19 +1,19 @@
-# test # Giải Phương Trình & Tính Toán Bằng Python
+# Tính Toán Phương Trình Bằng Python
 
-Dự án nhỏ sử dụng **Python** để giải phương trình, tính toán các biểu thức toán học và hiển thị kết quả trực quan, nhanh chóng.
+Chương trình viết bằng **Python** nhằm giải phương trình và thực hiện các phép tính toán học một cách nhanh chóng, chính xác.
 
-## ✨ Tính năng chính
-- Giải và tính toán phương trình trực tiếp qua dòng lệnh hoặc giao diện (nếu có).
-- Kiểm tra đầu vào hợp lệ và xử lý các trường hợp đặc biệt (ví dụ: vô nghiệm, vô số nghiệm, chia cho 0).
-- Dễ dàng mở rộng thêm các công thức hoặc phương trình mới.
+## 📐 Phương trình hỗ trợ
+- **Phương trình bậc nhất:** $ax + b = 0$
+- **Phương trình bậc hai:** $ax^2 + bx + c = 0$
+- *(Hoặc thay bằng phương trình / công thức riêng của bài toán)*
 
-## 🛠️ Công nghệ sử dụng
-- **Ngôn ngữ:** Python 3.x
-- **Thư viện:** *(Liệt kê thư viện nếu có, ví dụ: `math`, `numpy`, `sympy`)*
+## ⚙️ Chức năng
+- Nhận tham số đầu vào từ người dùng.
+- Tính toán nghiệm hoặc giá trị phương trình tự động.
+- Cảnh báo khi gặp trường hợp đặc biệt (vô nghiệm, vô số nghiệm, mẫu số bằng $0$).
 
-## 🚀 Hướng dẫn cài đặt và chạy
-
-1. **Clone repository về máy:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<ten-tai-khoan>/<ten-repo>.git
-   cd <ten-repo>
+## ▶️ Cách chạy
+```bash
+git clone [https://github.com/](https://github.com/)<username>/<repo-name>.git
+cd <repo-name>
+python solve.py
